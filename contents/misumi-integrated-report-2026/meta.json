@@ -1,7 +1,7 @@
 {
   "title": "Notice of Publication of Integrated Report 2026",
   "category": "Wirtschaft",
-  "description": "MISUMI’s Integrated Report 2026 outlines three growth strategies and the company’s stated approaches to AI, human capital and governance.",
+  "description": "MISUMI stellt seinen Integrated Report 2026 vor. Der Bericht behandelt Wachstumsstrategien, Digitalisierung, Personalentwicklung und Unternehmensführung.",
   "publishedAt": "2026-12-16T10:36:11Z",
   "draft": false,
   "sources": [
@@ -20,5 +20,7 @@
   ],
   "readingTime": 2,
   "hideSources": true,
-  "inLanguage": "en"
+  "inLanguage": "de-DE",
+  "featuredImage": "https://mix.fs.kg/i/f3988824/MISUMI%20logo.png",
+  "featuredImageAlt": "Logo von MISUMI Group Inc."
 }
