@@ -1,0 +1,11 @@
+Die Abseitsregel gilt als kompliziert, weil sie eine Momentaufnahme mit dem späteren Eingreifen in eine Spielsituation verbindet. Ein Spieler befindet sich grundsätzlich in Abseitsposition, wenn er in der gegnerischen Hälfte näher zur Torlinie steht als der Ball und der vorletzte Gegenspieler. Hände und Arme werden bei dieser Beurteilung nicht berücksichtigt. Auf gleicher Höhe mit dem vorletzten Gegenspieler liegt keine Abseitsposition vor.
+
+Wichtig ist: Eine Abseitsposition allein ist noch kein Vergehen. Strafbar wird sie erst, wenn der Spieler aktiv am Spiel teilnimmt. Das kann geschehen, indem er den Ball spielt oder berührt, einen Gegner beeinflusst oder aus der Position einen Vorteil erlangt. Ein Spieler, der weit vorne steht, aber nicht in das Spielgeschehen eingreift, wird daher nicht automatisch zurückgepfiffen.
+
+Entscheidend ist der Zeitpunkt, in dem ein Mitspieler den Ball spielt oder berührt. Die Schiedsrichter beurteilen die Position des Angreifers in diesem Moment und anschließend, ob er aktiv eingreift. Daraus ergeben sich schwierige Situationen: Ein Lauf kann legal beginnen und durch eine spätere Ballberührung relevant werden; ein Spieler kann im Abseits stehen, ohne den Gegner zu behindern.
+
+Die Regel enthält Ausnahmen. Aus einem direkten Torabstoß, Einwurf oder Eckstoß kann ein Spieler nicht unmittelbar wegen einer Abseitsposition bestraft werden. Diese Standardsituationen unterscheiden sich von einem normalen Zuspiel aus dem laufenden Spiel. Auch ein kontrolliertes Spielen des Balls durch einen Verteidiger kann die Bewertung verändern; ob eine absichtliche Spielaktion vorlag, ist eine konkrete Tatsachenfrage.
+
+Videobilder können helfen, den Moment der Ballabgabe und die relative Position zu prüfen. Sie machen die Entscheidung nicht automatisch unfehlbar: Kamerawinkel, Synchronisierung und die Frage, ob ein Spieler aktiv eingriff, bleiben relevant. Eine Millimeterlinie zeigt nur einen Teil der Regelanwendung.
+
+Der Deutsche Fußball-Bund veröffentlicht die geltenden Spielregeln. Für die Saison 2024/25 beschreibt Regel 11 die Abseitsposition und das Abseitsvergehen. Da Regelwerke aktualisiert werden können, sollte bei strittigen aktuellen Fällen die jeweils gültige Fassung konsultiert werden. Dieses Erklärstück fasst die Grundlogik zusammen, beurteilt aber keine konkrete Spielsituation.

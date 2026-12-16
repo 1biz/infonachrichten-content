@@ -1,0 +1,18 @@
+{
+  "title": "Wie wissenschaftliche Erkenntnisse geprüft und eingeordnet werden",
+  "category": "Wissen",
+  "description": "Ein Leitfaden zu Hypothese, Studie, Begutachtung und Replikation.",
+  "publishedAt": "2026-12-16T01:54:51Z",
+  "draft": false,
+  "sources": [
+    {
+      "title": "Kodex für gute wissenschaftliche Praxis – DFG",
+      "url": "https://www.dfg.de/de/grundlagen-themen/grundlagen-und-prinzipien-der-foerderung/gwp/kodex"
+    },
+    {
+      "title": "National Academies: Reproducibility and Replicability in Science",
+      "url": "https://nap.nationalacademies.org/catalog/25303/reproducibility-and-replicability-in-science"
+    }
+  ],
+  "readingTime": 2
+}

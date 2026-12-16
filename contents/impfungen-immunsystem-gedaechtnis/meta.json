@@ -1,0 +1,18 @@
+{
+  "title": "Wie Impfungen das immunologische Gedächtnis nutzen",
+  "category": "Wissen",
+  "description": "Ein allgemeinverständlicher Überblick über Antigene, Immunantwort und Sicherheitsprüfung.",
+  "publishedAt": "2026-12-16T01:54:51Z",
+  "draft": false,
+  "sources": [
+    {
+      "title": "WHO: Was ist Impfung?",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination"
+    },
+    {
+      "title": "Häufige Fragen zu Impfstoffen – Paul-Ehrlich-Institut",
+      "url": "https://www.pei.de/DE/service/faq/arzneimittel/faq-impfstoffe-inhalt.html?nn=487642"
+    }
+  ],
+  "readingTime": 2
+}

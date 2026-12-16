@@ -1,0 +1,18 @@
+{
+  "title": "Demografischer Wandel: Drei Entwicklungen, nicht nur eine",
+  "category": "Gesellschaft",
+  "description": "Einordnung von Geburten, Lebenserwartung und Migration als Faktoren der Bevölkerungsstruktur.",
+  "publishedAt": "2026-12-16T01:54:51Z",
+  "draft": false,
+  "sources": [
+    {
+      "title": "Statistisches Bundesamt: Bevölkerung",
+      "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/_inhalt.html"
+    },
+    {
+      "title": "Bundesinstitut für Bevölkerungsforschung: Demografie",
+      "url": "https://www.bib.bund.de/DE/Fakten/Fakt/B-Bevoelkerungsstand.html"
+    }
+  ],
+  "readingTime": 2
+}

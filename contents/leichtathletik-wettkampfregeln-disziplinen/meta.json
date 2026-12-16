@@ -1,0 +1,18 @@
+{
+  "title": "Leichtathletik: Wie technische Regeln faire Wettkämpfe ermöglichen",
+  "category": "Sport",
+  "description": "Ein Erklärstück zu Lauf-, Sprung- und Wurfdisziplinen und ihrer Regelbasis.",
+  "publishedAt": "2026-12-16T01:54:51Z",
+  "draft": false,
+  "sources": [
+    {
+      "title": "Buch der Regeln – World Athletics",
+      "url": "https://worldathletics.org/about-iaaf/documents/book-of-rules"
+    },
+    {
+      "title": "Technische Informationen und Regeländerungen – World Athletics",
+      "url": "https://www.worldathletics.org/en/organisation/documents/technical-information"
+    }
+  ],
+  "readingTime": 1
+}

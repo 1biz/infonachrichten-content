@@ -1,0 +1,11 @@
+## Ein Vorschlag ist noch kein Gesetz
+
+Wenn die Bundesregierung ein neues Gesetz ankündigt, klingt das oft nach einer bereits beschlossenen Regel. Tatsächlich beginnt damit häufig erst ein mehrstufiges Verfahren. Ein Entwurf kann von der Bundesregierung, aus der Mitte des Bundestages oder vom Bundesrat eingebracht werden. Erst nach Beratung und Abstimmung wird daraus ein Gesetz – und auch dann kann die Beteiligung des Bundesrates noch entscheidend sein.
+
+Bei Regierungsvorlagen wird zunächst der Bundesrat beteiligt. Er kann zum Entwurf Stellung nehmen; die Bundesregierung kann darauf reagieren. Danach beraten die Abgeordneten im Bundestag. In der ersten Lesung wird das Vorhaben im Plenum vorgestellt und grundsätzlich diskutiert. Anschließend geht es in der Regel an die zuständigen Ausschüsse. Dort prüfen Fachpolitikerinnen und Fachpolitiker Einzelheiten, holen gegebenenfalls Sachverständige an den Tisch und arbeiten an Änderungen.
+
+Nach der Ausschussberatung kommt der Entwurf zurück ins Plenum. In weiteren Lesungen wird über den Text beraten und schließlich abgestimmt. Das Verfahren ist nicht bloß eine Folge formaler Termine: Änderungen können den Inhalt eines Entwurfs deutlich verändern. Der Bundestag beschreibt den Bundesrat als beteiligt, weil die Länder bei Bundesgesetzen mitwirken. Ob dessen Zustimmung erforderlich ist oder ob er Einspruch einlegen kann, hängt von der Art des Gesetzes ab. Bei unterschiedlichen Positionen kann der Vermittlungsausschuss einen Kompromiss suchen.
+
+Ein aktuelles Beispiel ist der Regierungsentwurf zum Schutz vor digitaler Gewalt. Vorgesehen sind unter anderem neue Regeln zu bestimmten Deepfakes, Identitätsmissbrauch und gerichtlichen Auskunftsverfahren. Der Entwurf ist jedoch nicht mit geltendem Recht gleichzusetzen: Zum Recherchezeitpunkt am 16. Dezember 2026 stand die erste Beratung im Bundestag noch bevor. Der weitere Verlauf – und mögliche Änderungen – bleiben abzuwarten.
+
+Erst wenn das Verfahren abgeschlossen ist und das Gesetz ordnungsgemäß ausgefertigt und verkündet wurde, kann es in Kraft treten. Für Leserinnen und Leser ist deshalb die wichtigste Unterscheidung: angekündigt, beraten, beschlossen und geltend sind verschiedene Stationen.

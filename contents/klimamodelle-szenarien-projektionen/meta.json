@@ -1,0 +1,18 @@
+{
+  "title": "Klimamodelle liefern Projektionen, keine Wettervorhersage",
+  "category": "Wissen",
+  "description": "Wie Szenarien, Unsicherheit und Beobachtungen in der Klimaforschung zusammenwirken.",
+  "publishedAt": "2026-12-16T01:54:51Z",
+  "draft": false,
+  "sources": [
+    {
+      "title": "IPCC: Sixth Assessment Report – Synthesis Report",
+      "url": "https://www.ipcc.ch/report/ar6/syr/"
+    },
+    {
+      "title": "Deutscher Klimaatlas – Deutscher Wetterdienst",
+      "url": "https://kunden.dwd.de/klimaatlas/"
+    }
+  ],
+  "readingTime": 2
+}

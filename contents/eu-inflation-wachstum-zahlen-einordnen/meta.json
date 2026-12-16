@@ -1,0 +1,18 @@
+{
+  "title": "EU-Konjunkturdaten richtig vergleichen",
+  "category": "Wirtschaft",
+  "description": "Ein Leitfaden zu Länder-, Quartals- und Prognosewerten in Europa.",
+  "publishedAt": "2026-12-16T01:54:51Z",
+  "draft": false,
+  "sources": [
+    {
+      "title": "Eurostat: Wirtschaftsindikatoren Q2/Q3 2026",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/102206.pdf?v=5752439477359672"
+    },
+    {
+      "title": "Europäische Kommission: Herbstprognose 2026",
+      "url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/economic-forecasts/autumn-2026-economic-forecast-shows-continued-growth-amid-higher-inflation_en"
+    }
+  ],
+  "readingTime": 2
+}
