@@ -1,2 +1,3 @@
-# infonachrichten-content
-Published German-language articles and StructCMS content for infonachrichten.
+# InfoNachrichten
+
+German-language news and verified sources.
