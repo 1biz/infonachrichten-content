@@ -1,0 +1,15 @@
+Die Preise, die Industrieunternehmen für ihre Erzeugnisse verlangen, sind im November deutlich gestiegen. Das Statistische Bundesamt meldet ein Plus von 8,5 Prozent gegenüber dem Vorjahresmonat. Einen stärkeren Jahresanstieg gab es zuletzt im Februar 2023. Gegenüber Oktober legten die Preise um 0,4 Prozent zu. Die Daten zeigen vor allem den kräftigen Kostendruck bei Energie – sie bedeuten aber nicht, dass Verbraucherpreise im selben Umfang steigen.
+
+## Energie treibt den Gesamtwert
+
+Nach der am 18. Dezember veröffentlichten [Mitteilung des Statistischen Bundesamts](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_447_61241.html) lagen die Energiepreise im November 19,5 Prozent über dem Vorjahresniveau. Mineralölerzeugnisse waren 45,9 Prozent teurer als ein Jahr zuvor; bei Erdgas in der Verteilung betrug der Anstieg 23,4 Prozent, bei Strom 16,4 Prozent. Im Monatsvergleich fiel das Bild weniger einheitlich aus: Energie verteuerte sich gegenüber Oktober um 0,9 Prozent, Mineralölerzeugnisse wurden dagegen 1,2 Prozent günstiger.
+
+Auch außerhalb der Energie gab es spürbare Zuwächse. Vorleistungsgüter – also etwa Materialien und Bauteile, die Unternehmen in der Produktion einsetzen – kosteten 6,9 Prozent mehr als im November 2025. Bei Metallen lag der Anstieg bei 11,5 Prozent, bei chemischen Grundstoffen bei 14,7 Prozent. Investitionsgüter verteuerten sich um 2,7 Prozent. Verbrauchsgüter waren hingegen 0,8 Prozent billiger als vor einem Jahr; Nahrungsmittel insgesamt kosteten 2,4 Prozent weniger.
+
+## Was der Index aussagt – und was nicht
+
+Der Erzeugerpreisindex erfasst die Preise von Produkten, die in Deutschland hergestellt und im Inland verkauft werden. Er misst damit Preisveränderungen an einer frühen Stelle der Wertschöpfungskette. Er ist weder ein Maß für die gesamten Produktionskosten eines Betriebs noch ein Verbraucherpreisindex: Dienstleistungen und Importwaren bilden diesen Index nicht in derselben Weise ab, und die Preise im Laden können sich anders entwickeln.
+
+Höhere Erzeugerpreise können Unternehmen unter Druck setzen. Ob und wann sie Kosten an Geschäftskunden oder Haushalte weitergeben, hängt jedoch unter anderem von Verträgen, Wettbewerb, Lagerbeständen und eigenen Kosten ab. Aus dem Anstieg von 8,5 Prozent lässt sich deshalb keine gleich hohe künftige Inflation für Verbraucherinnen und Verbraucher ableiten. Der Destatis-Wert ist ein aktueller Hinweis auf den Preisdruck bei inländisch verkauften Industrieprodukten, keine Prognose für die nächste Verbraucherpreiszahl.
+
+Die Größenordnung des Jahresanstiegs wird auch in einer am selben Tag veröffentlichten [Reuters-Meldung bei Investing.com](https://in.investing.com/news/stock-market-news/german-producer-prices-rise-85-in-november-above-forecast-93CH-5764589) genannt. Dort wird der Anstieg von 8,5 Prozent ebenfalls berichtet; die Meldung hält außerdem fest, dass befragte Analysten im Mittel mit 8,0 Prozent gerechnet hatten. Für die Aufschlüsselung nach Energie und Gütergruppen ist die amtliche Destatis-Veröffentlichung maßgeblich.
