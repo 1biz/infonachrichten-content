@@ -1,0 +1,25 @@
+{
+  "title": "Bundesrat billigt Reform des Nachrichtendienstrechts",
+  "category": "Politik",
+  "description": "BND und Verfassungsschutz erhalten zusätzliche Befugnisse. Zugleich soll der Unabhängige Kontrollrat die Nachrichtendienste stärker überwachen.",
+  "publishedAt": "2026-12-19T07:00:28.000Z",
+  "draft": false,
+  "sources": [
+    {
+      "title": "Hessisches Ministerium des Innern: Nachrichtendienste erhalten neue Befugnisse",
+      "url": "https://innen.hessen.de/presse/nachrichtendienste-erhalten-neue-befugnisse"
+    },
+    {
+      "title": "Associated Press: Germany approves sweeping intelligence overhaul",
+      "url": "https://apnews.com/article/germany-strengthens-intelligence-agencies-bnd-bfv-0476a7130cbf75f521dc0811eedda9c3"
+    },
+    {
+      "title": "Deutscher Bundestag: Reform des Nachrichtendienstrechts",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw42-pa-inneres-nachrichtendienste-1222010"
+    }
+  ],
+  "readingTime": 3,
+  "featuredImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Reichstag_Berlin.jpg?width=1280",
+  "featuredImageAlt": "Das Reichstagsgebäude in Berlin, Sitz des Deutschen Bundestages.",
+  "featuredImageCaption": "Symbolbild: Das Reichstagsgebäude in Berlin. Foto: Jürgen Federau, Wikimedia Commons, CC0 1.0; die Aufnahme zeigt nicht die Bundesratssitzung vom 18. Dezember."
+}
