@@ -21,5 +21,8 @@
   "readingTime": 3,
   "featuredImage": "https://commons.wikimedia.org/wiki/Special:FilePath/Reichstag_Berlin.jpg?width=1280",
   "featuredImageAlt": "Das Reichstagsgebäude in Berlin, Sitz des Deutschen Bundestages.",
-  "featuredImageCaption": "Symbolbild: Das Reichstagsgebäude in Berlin. Foto: Jürgen Federau, Wikimedia Commons, CC0 1.0; die Aufnahme zeigt nicht die Bundesratssitzung vom 18. Dezember."
+  "featuredImageCaption": "Symbolbild: Das Reichstagsgebäude in Berlin. Foto: Jürgen Federau, Wikimedia Commons, CC0 1.0; die Aufnahme zeigt nicht die Bundesratssitzung vom 18. Dezember.",
+  "featuredImageSource": "https://commons.wikimedia.org/wiki/File:Reichstag_Berlin.jpg",
+  "featuredImageAuthor": "Jürgen Federau",
+  "featuredImageLicense": "CC0 1.0 Universal Public Domain Dedication — https://creativecommons.org/publicdomain/zero/1.0/"
 }
