@@ -1,0 +1,21 @@
+{
+  "title": "Bundeshaushalt: Wie aus einem Entwurf ein Beschluss wird",
+  "category": "Politik",
+  "description": "Von der Regierungsplanung bis zur Kontrolle durch Bundestag und Bundesrechnungshof: So entsteht der Bundeshaushalt.",
+  "publishedAt": "2026-12-27T11:45:50.000Z",
+  "draft": false,
+  "sources": [
+    {"title":"Deutscher Bundestag: Der Bundeshaushalt","url":"https://www.bundestag.de/parlament/aufgaben/haushalt_neu"},
+    {"title":"Grundgesetz, Artikel 110","url":"https://www.gesetze-im-internet.de/gg/art_110.html"},
+    {"title":"Deutscher Bundestag: Haushaltsausschuss","url":"https://www.bundestag.de/ausschuesse/a08_haushalt"},
+    {"title":"Wikimedia Commons: Reichstag Berlin.jpg — CC0 1.0","url":"https://commons.wikimedia.org/wiki/File:Reichstag_Berlin.jpg"}
+  ],
+  "readingTime": 3,
+  "hideSources": true,
+  "featuredImage": "https://upload.wikimedia.org/wikipedia/commons/6/69/Reichstag_Berlin.jpg",
+  "featuredImageAlt": "Das Reichstagsgebäude in Berlin, Sitz des Deutschen Bundestages",
+  "featuredImageCaption": "Reichstagsgebäude in Berlin. Foto: Jürgen Federau, CC0 1.0 (Wikimedia Commons). Symbolbild.",
+  "featuredImageSource": "https://commons.wikimedia.org/wiki/File:Reichstag_Berlin.jpg",
+  "featuredImageLicense": "CC0 1.0 Universal Public Domain Dedication, verified on Wikimedia Commons",
+  "inLanguage": "de-DE"
+}
