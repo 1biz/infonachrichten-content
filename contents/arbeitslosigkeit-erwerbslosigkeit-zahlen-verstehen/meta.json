@@ -1,0 +1,16 @@
+{
+  "title": "Arbeitslosigkeit oder Erwerbslosigkeit? Warum die Zahlen voneinander abweichen",
+  "category": "Wissen",
+  "description": "Die Bundesagentur für Arbeit und Destatis messen unterschiedliche Gruppen. Was Arbeitslosenquote und Erwerbslosenquote aussagen – und warum beide Zahlen sinnvoll sind.",
+  "publishedAt": "2026-12-31T07:00:00.000Z",
+  "draft": false,
+  "sources": [
+    {"title": "Erwerbslosigkeit – Statistisches Bundesamt (Destatis)", "url": "https://www.destatis.de/DE/Themen/Arbeit/Arbeitsmarkt/Erwerbslosigkeit/_inhalt.html"},
+    {"title": "Arbeitslosenquote und Arbeitslosenzahlen 2026 – Bundesagentur für Arbeit", "url": "https://www.arbeitsagentur.de/news/arbeitsmarkt"},
+    {"title": "Skyline Frankfurt am Main 2019 – Wikimedia Commons (CC0 1.0)", "url": "https://commons.wikimedia.org/wiki/File:Skyline_Frankfurt_am_Main_2019.jpg"}
+  ],
+  "readingTime": 4,
+  "featuredImage": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Skyline_Frankfurt_am_Main_2019.jpg",
+  "featuredImageAlt": "Skyline von Frankfurt am Main bei blauem Himmel",
+  "featuredImageCaption": "Frankfurt am Main. Foto: Marco Almbauer, CC0 1.0 (Wikimedia Commons)."
+}
